@@ -1,0 +1,39 @@
+{
+  "name": "llm-workflow",
+  "version": "0.1.0",
+  "description": "Bootstrap and run LLM-driven projects with structured workflows, specs, and task management",
+  "type": "module",
+  "bin": {
+    "llm-workflow": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "blueprint/"
+  ],
+  "keywords": [
+    "llm",
+    "ai",
+    "agentic",
+    "workflow",
+    "bootstrap",
+    "scaffolding",
+    "prompt",
+    "mcp",
+    "project-management",
+    "task-management",
+    "cursor",
+    "copilot",
+    "claude",
+    "chatgpt"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asadighi/llm-workflow"
+  },
+  "homepage": "https://github.com/asadighi/llm-workflow#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
